@@ -182,6 +182,27 @@ h1, h2, h3, h4 { font-family: var(--display); line-height: 1.12; letter-spacing:
 .founder-split .split-media img { max-width: 449px; margin: 0 auto; border-radius: 0; }
 .founder-split .section-title { font-size: clamp(32px, 5vw, 57px); }
 
+/* ---------- "As featured in" press strip (home) ---------- */
+.featured-in { padding: 56px 0 60px; text-align: center; }
+.featured-in .eyebrow { display: block; color: var(--muted); margin-bottom: 30px; }
+.featured-logos {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+  gap: 22px 60px; list-style: none;
+}
+.featured-logos a {
+  display: block; color: var(--text); opacity: .5;
+  font-family: var(--display); font-weight: 700; font-size: 26px;
+  letter-spacing: -0.015em; line-height: 1.2; white-space: nowrap;
+  transition: opacity .18s ease, color .18s ease;
+}
+.featured-logos a:hover { opacity: 1; color: #fff; }
+.featured-logos a.serif { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 700; }
+.featured-logos a.mono { font-family: var(--mono); font-weight: 600; font-size: 21px; letter-spacing: .05em; }
+.featured-in .more {
+  display: inline-block; margin-top: 30px;
+  font-family: var(--mono); font-size: 13px; letter-spacing: .08em; color: var(--blue-soft);
+}
+
 /* ---------- quote ---------- */
 .quote { text-align: center; max-width: 860px; margin: 0 auto; }
 .quote blockquote {
@@ -321,6 +342,9 @@ textarea { min-height: 150px; resize: vertical; }
   .nav-links.open { display: flex; }
   .job-card { grid-template-columns: 1fr; }
   .job-side { flex-direction: row; align-items: center; justify-content: space-between; }
+  .featured-logos { gap: 18px 40px; }
+  .featured-logos a { font-size: 21px; }
+  .featured-logos a.mono { font-size: 17px; }
 }
 @media (max-width: 560px) {
   .steps, .form-grid { grid-template-columns: 1fr; }
